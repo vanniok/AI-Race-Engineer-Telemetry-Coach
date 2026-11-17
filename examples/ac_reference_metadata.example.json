@@ -1,0 +1,15 @@
+{
+  "game_id": "ac",
+  "source_name": "请填写真实来源；这是 AC 格式模板，非真实参考圈",
+  "recorded_at": "2026-10-27T16:00:00+08:00",
+  "track_name": "请填日志中的 track_id / layout_id 或 [base]",
+  "car_model": "请填 AC 车型代号",
+  "lap_time": 90.0,
+  "track_temp": null,
+  "status": "review_only",
+  "conditions": {"surface": "unknown", "comparable": false},
+  "units": {
+    "elapsed_time": "s", "distance_pct": "fraction", "speed": "km/h",
+    "throttle": "fraction", "brake": "fraction", "steering": "rad"
+  }
+}

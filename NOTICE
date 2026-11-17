@@ -1,0 +1,7 @@
+Racing Coach V1.0 — public source edition
+Copyright 2026 vanniok
+
+Project-owned source is licensed under the Apache License, Version 2.0.
+Referenced dependencies retain their own licenses. See THIRD_PARTY_NOTICES.md.
+No Microsoft voice models, Speech SDK binaries, NaturalVoiceSAPIAdapter binaries,
+game content, customer telemetry or credentials are distributed in this repository.

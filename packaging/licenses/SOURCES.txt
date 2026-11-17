@@ -1,0 +1,5 @@
+PYTHON_THIRD_PARTY.html: https://docs.python.org/3.14/license.html
+OPENSSL_LICENSE.txt: https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.5/LICENSE.txt
+LIBFFI_LICENSE.txt: https://raw.githubusercontent.com/libffi/libffi/v3.4.8/LICENSE
+CPython-3.14.3-LICENSE.txt: https://github.com/python/cpython/blob/v3.14.3/LICENSE
+Tk-license.terms: bundled Tk 8.6.14 distribution, https://www.tcl-lang.org/

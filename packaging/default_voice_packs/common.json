@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "welcome": "{customer_name}，欢迎使用赛车教练，祝您练习顺利。",
+  "default_customer_name": "车手"
+}

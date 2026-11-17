@@ -1,0 +1,31 @@
+{
+  "game_id": "iracing",
+  "source_name": "请填写真实来源；这是格式模板，非高手参考数据",
+  "source_url": null,
+  "recorded_at": "2026-10-27T16:00:00+08:00",
+  "track_name": "请填与教练日志完全相同的赛道 / 配置",
+  "car_model": "请填与教练日志完全相同的车型代号",
+  "lap_time": 90.0,
+  "track_temp": null,
+  "status": "review_only",
+  "conditions": {
+    "surface": "unknown",
+    "comparable": false
+  },
+  "units": {
+    "elapsed_time": "s",
+    "distance_pct": "fraction",
+    "speed": "km/h",
+    "throttle": "fraction",
+    "brake": "fraction",
+    "steering": "rad"
+  },
+  "columns": {
+    "elapsed_time": "elapsed_time",
+    "distance_pct": "distance_pct",
+    "speed": "speed",
+    "throttle": "throttle",
+    "brake": "brake",
+    "steering": "steering"
+  }
+}

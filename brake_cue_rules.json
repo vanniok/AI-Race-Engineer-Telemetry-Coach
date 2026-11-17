@@ -1,0 +1,18 @@
+{
+  "preview_distance_m": 200,
+  "trigger_tolerance_m": 5,
+  "latest_announcement_distance_m": 120,
+  "preferred_steering_rad": 0.15,
+  "preferred_brake_max": 0.05,
+  "brake_threshold": 0.05,
+  "min_braking_distance_m": 10,
+  "max_reference_shift_m": 100,
+  "group_exit_distance_m": 20,
+  "group_exit_steering_rad": 0.04,
+  "group_exit_throttle": 0.35,
+  "min_speed_drop_kmh": 4,
+  "min_speed_recovery_kmh": 4,
+  "distance_message": "前方刹车点{metres}米",
+  "prepare_message": "前方准备刹车",
+  "beginner_message": "前方注意提前刹车"
+}

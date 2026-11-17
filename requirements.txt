@@ -1,0 +1,4 @@
+numpy>=1.24
+pandas>=2.0
+pyirsdk
+comtypes>=1.4; sys_platform == 'win32'
