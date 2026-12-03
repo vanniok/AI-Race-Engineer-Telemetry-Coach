@@ -105,7 +105,7 @@ class RecordHelperTests(unittest.TestCase):
         self.assertEqual(errors, {})
 
     def test_long_welcome_sentence_is_address_error_not_customer_identity_error(self):
-        values, errors = ui.customer_form_validation("小林", "欢迎您来到弯心模拟器店，请尽情输出，我的大人")
+        values, errors = ui.customer_form_validation("小林", "欢迎您来到模拟器店，请尽情输出，我的大人")
         self.assertEqual(values["nickname"], "小林")
         self.assertEqual(set(errors), {"address"})
         self.assertIn("12", errors["address"])
