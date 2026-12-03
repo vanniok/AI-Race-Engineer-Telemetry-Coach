@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "driving": {
+    "speed_loss_threshold_kmh": 5.0,
+    "brake_delta_threshold": 0.12,
+    "throttle_delta_threshold": 0.20,
+    "cooldown_s": 8.0,
+    "spatial_points": 1000,
+    "speech_max_age_s": 4.0,
+    "min_coaching_speed_kmh": 20.0,
+    "max_speed_deficit_kmh": 80.0,
+    "segment_count": 20,
+    "throttle_brake_max": 0.05
+  },
+  "focus": {
+    "max_targets": 2,
+    "lap_count": 3,
+    "max_message_chars": 38,
+    "max_corner_chars": 12,
+    "steering_max": 0.12,
+    "brake_max": 0.03,
+    "throttle_min": 0.35,
+    "min_speed_kmh": 50.0,
+    "straight_stable_s": 0.5,
+    "after_corner_min": 0.005,
+    "after_corner_max": 0.08
+  },
+  "lap_feedback": {
+    "delta_s": 0.05,
+    "pending_s": 15.0,
+    "brake_max": 0.05,
+    "steering_max": 0.15
+  },
+  "welcome": {
+    "entry_stable_s": 0.5,
+    "exit_stable_s": 2.0,
+    "max_speed_kmh": 20.0,
+    "max_sample_gap_s": 0.75,
+    "reconnect_grace_s": 5.0,
+    "fallback_stable_s": 2.0,
+    "fallback_speed_max": 1.0,
+    "fallback_throttle_max": 0.05,
+    "departure_speed_min": 5.0
+  }
+}

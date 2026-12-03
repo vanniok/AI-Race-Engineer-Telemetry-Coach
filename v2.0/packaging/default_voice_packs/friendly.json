@@ -1,0 +1,24 @@
+{
+  "id": "friendly",
+  "schema_version": 1,
+  "delivery": {"sapi_rate": -1, "volume": 85, "pitch": 2, "fallback_rate": 165},
+  "messages": {
+    "lap_first": ["第一圈有效成绩记下来啦，{address}我们继续。", "这一圈稳稳完成啦，继续找节奏。"],
+    "lap_best": ["哇，{address}新的个人最佳，好棒！", "又刷新个人最佳啦，{address}这圈很漂亮！"],
+    "lap_faster": ["哇，{address}这圈比上圈快了，好棒！", "这圈又有进步啦，节奏越来越好了！", "{address}这圈更快啦，继续保持这个节奏。"],
+    "lap_steady": ["这圈节奏挺稳定，我们继续。", "稳稳跑完啦，{address}先把节奏保持住。"],
+    "lap_slower": ["这圈稍慢一点，没关系，我们先把节奏跑稳。", "{address}别着急，下一圈专心做好一个弯就好。"],
+    "advice_brake": ["{address}这里比参考圈慢 {deficit:.0f} 公里每小时，刹车输入较高，下圈我们一起留意制动点和刹车释放。"],
+    "advice_throttle": ["{address}这里比参考圈慢 {deficit:.0f} 公里每小时，油门输入较低，下圈我们一起留意出弯加速时机。"],
+    "advice_speed": ["{address}这里比参考圈慢 {deficit:.0f} 公里每小时，下圈我们一起留意弯道速度和行车路线。"],
+    "focus_reminder": ["{address}复盘目标，{message}"],
+    "focus_short": ["下圈留意{corner}的{topic}。"],
+    "test": ["{address}我会陪你练车。先放松，我们慢慢找到节奏。", "这圈比上圈更快啦，好棒，继续保持这个节奏。", "下圈我们一起留意刹车释放，稳稳地出弯就好。"],
+    "test_english": ["Local voice test, first message. Nice driving!", "Local voice test, second message. You're doing great!", "Local voice test, third message. Enjoy your next lap!"],
+    "diagnostic": ["语音测试，第一句。", "语音测试，第二句。", "语音测试，第三句。"]
+  },
+  "labels": {
+    "metric": {"brake_start": "制动起点", "brake_release": "刹车释放", "throttle_recovery": "油门衔接", "min_speed": "最低速度", "default": "驾驶节奏"},
+    "corner_default": "这个弯段"
+  }
+}

@@ -1,0 +1,8 @@
+Racing Coach V2.0 — Assetto Corsa public source edition
+Copyright 2026 vanniok
+
+The project-owned code is licensed under the Apache License, Version 2.0.
+This edition builds on the author's Apache-2.0 Racing Coach V1.0.
+The modified SpotterEngineer proximity.lua module is copyright (c) 2026 Deko
+and is distributed under its original MIT license. See THIRD_PARTY_NOTICES.md
+and the LICENSE file next to proximity.lua.

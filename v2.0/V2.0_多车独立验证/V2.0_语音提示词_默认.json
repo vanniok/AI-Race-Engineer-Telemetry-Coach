@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "language": "zh-CN",
+  "phrases": {
+    "pit.welcome": "{customer_name}，维修区电台已接通，准备好后可以上场。",
+    "spotter.left": [
+      "左边有车并排。",
+      "注意，左侧来车。",
+      "留意左侧车辆。"
+    ],
+    "spotter.right": [
+      "右边有车并排。",
+      "注意，右侧来车。",
+      "留意右侧车辆。"
+    ],
+    "spotter.both": "两侧都有车，保持当前线路。",
+    "spotter.hold": "两侧车辆仍在并排。",
+    "spotter.hold_left": [
+      "右侧仍有车。",
+      "保持线路，右边还在并排。",
+      "右边还没空出来。"
+    ],
+    "spotter.hold_right": [
+      "左侧仍有车。",
+      "保持线路，左边还在并排。",
+      "左边还没空出来。"
+    ],
+    "spotter.clear_left": "左侧已空，右侧仍有车。",
+    "spotter.clear_right": "右侧已空，左侧仍有车。",
+    "spotter.clear": "两侧都已空出。",
+    "race.ready": "准备发车，等候起跑信号。",
+    "race.start": "绿旗，起跑。",
+    "race.resume": "绿旗，比赛继续。",
+    "race.lead": "你已升到首位。",
+    "race.position": "当前名次，第{position}位。",
+    "race.laps_remaining": "距离完赛还有{laps}圈。",
+    "race.final_lap": "进入最后一圈。",
+    "race.finish": "已通过终点，本场完赛。",
+    "race.win": "率先过线，恭喜夺冠。",
+    "pace.lap_time": "刚才这圈用时{lap_time}。",
+    "pace.gap_ahead_closing": "你落后前车{gap_seconds}秒。",
+    "pace.gap_behind_closing": "后车正在接近，间隔{gap_seconds}秒。",
+    "flag.yellow": "出示黄旗，注意前方。",
+    "flag.blue": "出示蓝旗，留意后方快车。",
+    "hazard.ahead": "前方车辆速度较低。",
+    "hazard.rejoin": "返回赛道前请留意后方来车。",
+    "hazard.spin": "车辆刚发生旋转，确认来车位置后再起步。",
+    "pit.opponent_entered": "{opponent_role}已驶入维修区。",
+    "pit.exit_traffic": "驶出维修区时注意赛道上的来车。",
+    "fuel.low": "剩余油量较低。",
+    "fuel.range": "按当前耗油量，还能行驶约{laps}圈。",
+    "fuel.box_this_lap": "建议本圈进站补油。",
+    "car.possible_damage": "可能受到撞击，请检查车况。",
+    "car.contact": "与其他赛车发生接触。",
+    "rules.track_limits": "注意赛道边界。",
+    "rules.pit_speeding": "维修区车速过高，请减速。",
+    "rules.penalty": "收到比赛处罚，请查看游戏提示。",
+    "pace.overall_best": "你做出了本场最快圈。",
+    "pace.personal_best": "你刷新了自己的本场圈速。",
+    "pace.opponent_overall_best": "当前第{position}位车手刷新全场最快，圈时{lap_time}。"
+  }
+}
