@@ -1,8 +1,16 @@
-# Racing Coach V1.0
+# Racing Coach
+
+## 最新版本 · Racing Coach 2.0
+
+适用于 Windows 上的 Assetto Corsa。支持单人教练、离线 AI 多车竞赛电台，以及玩家与同场对手的圈速复盘。多车模式需要安装并启用 Custom Shaders Patch（CSP）。
+
+**[开始使用 2.0](v2.0/README.md)** · [2.0 源码](v2.0/)
+
+## Racing Coach 1.0
 
 Windows 本地赛车遥测教练，支持 Assetto Corsa 与 iRacing。提供客户档案、有效圈记录、参考圈、刹车提示、赛后复盘、CSV、遥测曲线、Windows SAPI 语音及顶部字幕。
 
-## 运行
+### 运行
 
 在 Windows 安装 Python 3.14，进入本目录执行：
 
@@ -16,13 +24,13 @@ py -3.14 -m venv .venv
 
 公开版不附带、下载或临时注册第三方离线声线适配器、Microsoft Speech SDK、ONNX Runtime DLL 或微软模型，不提供这些模型的导入功能。安装声线请通过合法授权的系统渠道。原本地版与公开版的启动/声线分发范围不同，遥测和刹车业务规则保持一致。
 
-## 测试和构建
+### 测试和构建
 
 双击 Run_Tests.cmd，或运行 `.venv/Scripts/python.exe -B tools/run_tests.py`。测试使用临时副本和合成数据，不读取客户库，不连接游戏、不播放音频；完整结果见 PUBLICATION_CHECK.md。依赖/权限导致的跳过不能视为已实测。
 
 构建：先在本虚拟环境安装 requirements-build.txt，再运行 `.venv/Scripts/python.exe -B tools/build_public.py`。只生成 Windows 系统语音版；依赖许可证随构建收集。此源码交付未重新验收完整 EXE 或真实游戏发声。
 
-## 许可与继续使用
+### 许可与继续使用
 
 Copyright 2026 vanniok。本项目自有代码采用 [Apache License 2.0](LICENSE)。允许他人使用、修改和商业分发，也不妨碍版权所有者继续修改、组合或商业使用自己拥有版权的代码。Apache 2.0 是非独占许可，不赋予对他人已获授权版本的随意撤销权，也不赋予对他人独立新增代码的所有权。
 
