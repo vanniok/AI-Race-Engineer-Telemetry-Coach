@@ -1,6 +1,12 @@
 # Racing Coach
 
-## 最新版本 · Racing Coach 2.0
+## 最新版本 · Racing Coach 3.0
+
+适用于 Windows 上的 Assetto Corsa。3.0 增加单人初级的首次过线、撞墙安抚与脱困提醒，以及支持历史圈和 CSV 基准的进阶复盘。离线 AI 多车电台和同场对手复盘继续提供。游戏内字幕、碰撞识别和多车电台需兼容的 Custom Shaders Patch（CSP）。
+
+**[开始使用 3.0](v3.0/README.md)** · [3.0 源码](v3.0/) · [v3.0.0 Release](https://github.com/vanniok/AI-Race-Engineer-Telemetry-Coach/releases/tag/v3.0.0)
+
+## Racing Coach 2.0
 
 适用于 Windows 上的 Assetto Corsa。支持单人教练、离线 AI 多车竞赛电台，以及玩家与同场对手的圈速复盘。多车模式需要安装并启用 Custom Shaders Patch（CSP）。
 

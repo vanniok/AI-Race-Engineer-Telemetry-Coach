@@ -1,0 +1,24 @@
+{
+  "id": "engineer",
+  "schema_version": 1,
+  "delivery": {"sapi_rate": 1, "volume": 100, "pitch": 0, "fallback_rate": 200},
+  "messages": {
+    "lap_first": ["首个有效圈已记录。"],
+    "lap_best": ["刷新个人最佳圈。"],
+    "lap_faster": ["本圈比上一有效圈更快。"],
+    "lap_steady": ["本圈与上一有效圈基本持平。"],
+    "lap_slower": ["本圈比上一有效圈稍慢，继续保持稳定。"],
+    "advice_brake": ["这里比参考圈慢 {deficit:.0f} 公里每小时，刹车输入较高，下圈检查制动点和刹车释放。"],
+    "advice_throttle": ["这里比参考圈慢 {deficit:.0f} 公里每小时，油门输入较低，下圈检查出弯加速时机。"],
+    "advice_speed": ["这里比参考圈慢 {deficit:.0f} 公里每小时，下圈检查弯道速度和行车路线。"],
+    "focus_reminder": ["复盘目标，{message}"],
+    "focus_short": ["下圈留意{corner}的{topic}。"],
+    "test": ["工程师语音测试。无线电检查，准备记录有效圈。", "本圈比上一有效圈更快。继续保持稳定。", "下一圈检查刹车释放，确认出弯加速时机。"],
+    "test_english": ["Voice check, first message.", "Voice check, second message.", "Voice check complete, third message."],
+    "diagnostic": ["语音测试，第一句。", "语音测试，第二句。", "语音测试，第三句。"]
+  },
+  "labels": {
+    "metric": {"brake_start": "制动起点", "brake_release": "刹车释放", "throttle_recovery": "油门衔接", "min_speed": "最低速度", "default": "驾驶节奏"},
+    "corner_default": "这个弯段"
+  }
+}

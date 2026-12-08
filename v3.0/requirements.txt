@@ -1,0 +1,4 @@
+# Windows x64 desktop, CPython 3.14. The separate race environment has its own requirements.txt.
+numpy==2.5.4
+pandas==3.1.0
+comtypes==1.4.17; sys_platform == 'win32'

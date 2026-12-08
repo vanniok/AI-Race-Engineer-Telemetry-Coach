@@ -1,0 +1,8 @@
+Racing Coach 3.0 — Assetto Corsa public source edition
+Copyright 2026 vanniok
+
+Project-owned source follows the Apache License, Version 2.0.
+This source edition builds on the author's Apache-2.0 Racing Coach V2.0.
+The modified SpotterEngineer proximity.lua retains Deko's MIT license.
+The adapted openASC asc-acd folder key retains its MIT notice in
+single_coach/ac_car_gears.py. See THIRD_PARTY_NOTICES.md.
